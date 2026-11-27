@@ -8,11 +8,12 @@ const servicesMap = new Map<string, string[]>([
   ["Tarot Guidance", ["Jwalant S.", "Nona", "Saachi A.", "Monika S."]],
   ["Energy Healing", ["Pooja", "Nona", "Monika"]],
   ["Astrology", ["Monika"]],
-  ["Numerology", ["Saachi A."]],
+  ["Numerology", ["Saachi A.", "Jwalant S."]],
   ["Name Correction", ["Saachi A."]],
   ["Conscious Guidance", ["Pooja"]],
   ["Meditation", ["Jwalant S."]],
   ["Vastu", ["Saachi A."]],
+  ["Tarot Course", ["Jwalant S."]],
 ]);
 
 // Service -> Session Map (ONLY for specific services)
