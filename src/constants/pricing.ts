@@ -5,6 +5,7 @@ export const servicePricing = new Map<string, number>([
   ["Numerology", 7500],
   ["Name Correction", 15000],
   ["Conscious Guidance", 15000],
+  ["Tarot Course", 45000],
 ]);
 
 export const meditationSessionPricing = new Map<string, number>([
